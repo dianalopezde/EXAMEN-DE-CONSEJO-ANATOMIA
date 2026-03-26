@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Médula espinal – Ligamentos dentados",
+    "imagen_referencia": "Figura 2-1 (A, B, C) — Cara posterior de la médula espinal C2-T1",
+    "pregunta": "Observando la figura 2-1B del libro de Haines, se aprecia una estructura laminar de tejido pial que se extiende lateralmente desde la médula espinal hacia la duramadre, alternando con las raíces nerviosas. Un cirujano que confunde esta estructura con tejido cicatricial y la secciona durante una laminectomía cervical provocará:",
+    "opciones": {
+      "a": "Pérdida de la barrera hematoencefálica en el nivel correspondiente",
+      "b": "Desestabilización de la médula dentro del saco dural, con riesgo de lesión por tracción",
+      "c": "Interrupción del drenaje de LCR hacia el espacio subaracnoideo",
+      "d": "Sección inadvertida de las fibras del tracto corticoespinal lateral"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Los ligamentos dentados son láminas de tejido pial que, según Haines (fig. 2-1), 'fijan la médula espinal dentro del saco dural'. Al seccionar estos ligamentos se pierde el anclaje lateral que mantiene la médula centrada y protegida frente a movimientos bruscos. No participan en el transporte de LCR (función de las granulaciones aracnoideas) ni conforman la barrera hematoencefálica.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-1, pág. 32"
+  },
+  {
+    "id": 2,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Médula espinal – Nervio accesorio",
+    "imagen_referencia": "Figura 2-1B — Cara posterior de la médula espinal C2-C4",
+    "pregunta": "En la figura 2-1B de Haines se identifica el nervio accesorio (XI) en la región cervical. ¿Entre qué estructuras discurre este nervio a nivel de la médula espinal cervical alta?",
+    "opciones": {
+      "a": "Por el surco medio posterior, medial a las columnas de Clarke",
+      "b": "Entre las raíces anteriores y posteriores de los nervios espinales",
+      "c": "Adosado a la cara anterior de los ligamentos dentados",
+      "d": "Por el espacio epidural lateral, externo a la duramadre"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-1B de Haines muestra explícitamente que 'el nervio accesorio discurre entre las raíces anteriores y posteriores'. Esto es relevante clínicamente: en cirugías que involucran el acceso lateral a la médula espinal cervical alta, el nervio XI puede lesionarse si no se respetan estos planos anatómicos.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-1B, pág. 32"
+  },
+  {
+    "id": 3,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Médula espinal – Vascularización",
+    "imagen_referencia": "Figura 2-3 — Representación semiesquemática de arterias medulares",
+    "pregunta": "La figura 2-3 de Haines muestra el esquema vascular de la médula espinal. Un paciente de 65 años con aneurisma aórtico toracoabdominal intervenido quirúrgicamente desarrolla paraplejía y pérdida de dolor/temperatura por debajo de T10, con preservación de propiocepción y tacto epicrítico. La arteria comprometida durante la cirugía, identificada en esa figura como 'inusualmente grande', es:",
+    "opciones": {
+      "a": "La arteria espinal posterior derecha, rama de la vertebral",
+      "b": "La arteria de Adamkiewicz, que en general se origina en el lado izquierdo en T9-L1",
+      "c": "La corona vascular arterial, plexo anastomótico de la superficie medular",
+      "d": "Una arteria radicular anterior a nivel T4, rama de la intercostal"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-3 ilustra el sistema arterial medular. Haines describe la arteria de Adamkiewicz como 'una arteria medular espinal inusualmente grande, que en general se origina en el lado izquierdo en los niveles torácico inferior o lumbar superior (T9-L1)'. Su oclusión durante cirugías aórticas causa síndrome de arteria espinal anterior: paraparesia y pérdida de sensibilidad termoalgésica con preservación de columnas posteriores.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-3, pág. 34"
+  },
+  {
+    "id": 4,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Médula espinal – Radiculopatía cervical",
+    "imagen_referencia": "Figura 2-1 y 2-2 — Morfología de raíces nerviosas espinales",
+    "pregunta": "Las figuras 2-1 y 2-2 muestran las raíces nerviosas espinales cervicales. Según los datos epidemiológicos presentados en el texto que acompaña estas figuras, un paciente con hernia discal cervical que presenta dolor irradiado al dedo meñique, debilidad de los músculos intrínsecos de la mano e hiporreflexia tricipital, tiene mayor probabilidad de compromiso del nivel:",
+    "opciones": {
+      "a": "C4-C5, nivel más frecuente con 40-45%",
+      "b": "C5-C6, segundo nivel en frecuencia con 16-20%",
+      "c": "C6-C7, nivel más frecuente con 65-70%, que compromete la raíz C7",
+      "d": "C7-T1, con compromiso de raíz C8"
+    },
+    "respuesta_correcta": "d",
+    "justificacion": "Los síntomas descritos (dolor al dedo meñique, debilidad de intrínsecos de la mano, hiporreflexia tricipital) corresponden a la raíz C8, que emerge del nivel C7-T1. Haines indica que los niveles más frecuentes son C6-C7 (65-70%) y C5-C6 (16-20%), pero el patrón clínico aquí apunta específicamente a C8, que corresponde al nivel C7-T1, independientemente de la frecuencia general.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-1, pág. 33"
+  },
+  {
+    "id": 5,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cola de caballo – RM sagital y punción lumbar",
+    "imagen_referencia": "Figura 2-4C — RM sagital potenciada en T2 de médula espinal lumbar",
+    "pregunta": "La figura 2-4C de Haines muestra una RM sagital T2 del segmento lumbar. Se observa la cisterna lumbar como una zona de señal brillante en T2, por debajo del cono medular. Para realizar una punción lumbar segura y obtener LCR de esta cisterna sin riesgo de lesionar la médula, ¿entre qué vértebras se debe insertar preferentemente la aguja?",
+    "opciones": {
+      "a": "L1-L2, inmediatamente por debajo del cono medular",
+      "b": "L2-L3, zona de transición toracolumbar",
+      "c": "L4-L5 (preferiblemente) o L3-L4",
+      "d": "L5-S1, espacio del saco dural terminal"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines precisa en la descripción de la figura 2-4 que 'para realizar una punción lumbar se inserta una aguja de calibre grueso (18-22 G) entre las vértebras L4 y L5 (preferiblemente) o L3 y L4, y se extrae una muestra de LCR de la cisterna lumbar'. A este nivel no existe médula espinal (el cono medular termina aproximadamente en L1-L2) y la aguja sólo atraviesa las raíces de la cola de caballo, que se apartan al paso de la aguja.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-4, pág. 35-36"
+  },
+  {
+    "id": 6,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cola de caballo – Síndrome clínico",
+    "imagen_referencia": "Figura 2-4A y 2-4B — Cola de caballo in situ y con raíces extendidas",
+    "pregunta": "Las figuras 2-4A y 2-4B de Haines muestran la cola de caballo in situ y con raíces extendidas. Un paciente con tumor que la comprime presenta retención urinaria, incontinencia fecal e impotencia sexual. ¿Cuál de los siguientes NO forma parte del síndrome de la cola de caballo descrito por Haines?",
+    "opciones": {
+      "a": "Anestesia en silla de montar (nalgas, muslos posteriores, genitales, periné)",
+      "b": "Hiporreflexia o arreflexia del miembro inferior",
+      "c": "Paraplejía espástica con hiperreflexia y Babinski positivo",
+      "d": "Retención urinaria frecuente e incontinencia fecal"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "El síndrome de la cola de caballo es una lesión de neurona motora inferior (raíces nerviosas periféricas), no de médula espinal. Haines enumera sus síntomas: debilidad e 'hiporreflexia o arreflexia del miembro inferior', anestesia en silla de montar y retención urinaria. La paraplejía espástica con hiperreflexia y Babinski corresponde a lesión de neurona motora superior (médula espinal), lo cual es incompatible con la semiología de la cola de caballo.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-4, pág. 36"
+  },
+  {
+    "id": 7,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Corteza cerebral – Delimitación de lóbulos",
+    "imagen_referencia": "Figura 2-5A — Visión lateral del hemisferio cerebral con lóbulos",
+    "pregunta": "En la figura 2-5A de Haines, que muestra la cara lateral del hemisferio, se identifican los surcos que delimitan los lóbulos. Un neurocirujano planea colocar un electrodo de estimulación cortical sobre el giro precentral. Para localizarlo debe identificar el surco que lo separa del lóbulo parietal. ¿Cuál es ese surco?",
+    "opciones": {
+      "a": "Surco lateral (de Silvio), límite frontotemporal",
+      "b": "Surco central (de Rolando), límite frontoparietal",
+      "c": "Surco parietooccipital, visible en la cara lateral",
+      "d": "Surco del cíngulo, en la cara medial del hemisferio"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-5A de Haines muestra claramente que 'el surco central (de Rolando) separa los lóbulos frontal y parietal'. El giro precentral (área 4, corteza motora primaria) es anterior al surco central, y el giro poscentral (corteza somatosensitiva primaria) es posterior a él. El surco lateral separa los lóbulos frontal y temporal, mientras que el surco del cíngulo es una referencia de la cara medial.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-5A, pág. 37"
+  },
+  {
+    "id": 8,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Corteza cerebral – Cara medial y surcos",
+    "imagen_referencia": "Figura 2-5B — Visión medial del hemisferio cerebral",
+    "pregunta": "La figura 2-5B de Haines muestra la cara medial del hemisferio. ¿Qué estructura delimita en la cara medial las porciones mediales de los lóbulos frontal y parietal, separándolos del lóbulo límbico?",
+    "opciones": {
+      "a": "Surco parietooccipital, que separa el lóbulo parietal del occipital",
+      "b": "Surco del cíngulo, que separa las porciones mediales del lóbulo frontal y parietal del lóbulo límbico",
+      "c": "Surco central extendido hasta la cara medial, que delimita el giro paracentral anterior",
+      "d": "Incisura preoccipital, que es el punto de referencia para el límite occipital"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines indica en la descripción de la figura 2-5B que 'en la cara medial, el surco del cíngulo separa las porciones mediales de los lóbulos frontal y parietal del lóbulo límbico'. Además, la continuación imaginaria del surco central converge con el surco del cíngulo formando el límite entre los lóbulos frontal y parietal en la cara medial.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-5B, pág. 38"
+  },
+  {
+    "id": 9,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Áreas de Brodmann – Corteza motora y sensitiva",
+    "imagen_referencia": "Figura 2-6A — Áreas de Brodmann en cara lateral",
+    "pregunta": "La figura 2-6A de Haines muestra las áreas de Brodmann más frecuentemente descritas. ¿Cuál de las siguientes asignaciones de áreas de Brodmann es correcta según esta figura?",
+    "opciones": {
+      "a": "Área 4: corteza somatosensitiva primaria; áreas 3,1,2: corteza somatomotora primaria",
+      "b": "Área 4: corteza somatomotora primaria; áreas 3,1,2: corteza somatosensitiva primaria",
+      "c": "Área 17: corteza auditiva primaria; área 41: corteza visual primaria",
+      "d": "Área 6: corteza somatomotora primaria; área 4: corteza premotora"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines señala en la figura 2-6 que 'el área 4 comprende la corteza somatomotora primaria; las áreas 3, 1 y 2 la corteza somatosensitiva primaria, y el área 17, la corteza visual primaria. El área 41 corresponde a la corteza auditiva primaria'. El área 4 está en el giro precentral (anterior al surco central) y las áreas 3,1,2 en el giro poscentral (posterior al surco central).",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-6, pág. 39"
+  },
+  {
+    "id": 10,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Afasia de Broca – Áreas 44 y 45",
+    "imagen_referencia": "Figura 2-6A — Giro frontal inferior con porciones sombreadas (áreas 44-45)",
+    "pregunta": "En la figura 2-6A de Haines, se muestran sombreadas las áreas 44 y 45 en el giro frontal inferior. Un médico residente evalúa a un paciente diestro que habla muy poco, con gran esfuerzo, con frases cortas, pero que comprende perfectamente las órdenes y es consciente de sus errores. La lesión se localiza en:",
+    "opciones": {
+      "a": "Áreas 39 y 40 del lóbulo parietal inferior izquierdo (afasia de Wernicke)",
+      "b": "Áreas 44 y 45 del giro frontal inferior izquierdo (afasia de Broca)",
+      "c": "Área 22 del giro temporal superior izquierdo (afasia de Wernicke pura)",
+      "d": "Área 17 del polo occipital izquierdo (alexia cortical)"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-6 que las áreas 44 y 45 sombreadas corresponden a la afasia de Broca: 'también llamada afasia motora, expresiva o no fluente. Estos pacientes no presentan parálisis del aparato vocal, sino que tienen grandes dificultades para transformar las ideas en palabras... pueden presentar mutismo o hablar con lentitud y torpeza... Los pacientes son conscientes de sus déficits'. La comprensión está preservada porque el área de Wernicke no está lesionada.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-6, pág. 39"
+  },
+  {
+    "id": 11,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Afasia de Wernicke – Áreas 39, 40 y 22",
+    "imagen_referencia": "Figura 2-6A — Lóbulo parietal inferior con áreas 39 y 40 sombreadas",
+    "pregunta": "Según la figura 2-6A de Haines, las lesiones en el lóbulo parietal inferior (áreas 39-40) que se extienden al área 22 producen afasia de Wernicke. Un paciente habla libremente pero sus oraciones no tienen sentido ('ensalada de palabras'). No reconoce sus propios errores. ¿Cuál es el nombre técnico del fenómeno de usar palabras incorrectas en el contexto equivocado que describe Haines?",
+    "opciones": {
+      "a": "Apraxia del habla",
+      "b": "Parafasia",
+      "c": "Anartria",
+      "d": "Alexia"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines define en el texto de la figura 2-6 que en la afasia de Wernicke 'Los pacientes con una afasia sensitiva hablan libremente y sin dudar, pero lo que dicen carece de sentido porque utilizan palabras inadecuadas en lugares inadecuados de la frase (parafasia, a veces llamada ensalada de palabras). Los pacientes no son conscientes de sus déficits'. La parafasia es el término técnico que designa la sustitución de palabras o fonemas.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-6, pág. 40"
+  },
+  {
+    "id": 12,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Somatotopía cortical – Giros paracentrales",
+    "imagen_referencia": "Figura 2-7B — Cara medial del hemisferio con somatotopía sensitivo-motora",
+    "pregunta": "La figura 2-7B de Haines muestra la cara medial del hemisferio derecho con la representación somatotópica. Un paciente sufre infarto en el territorio de la arteria cerebral anterior izquierda. Observando esta figura, ¿qué déficit motor y en qué lado del cuerpo se esperaría?",
+    "opciones": {
+      "a": "Hemiplejía izquierda con predominio braquiofacial (lesión del área de cara y brazo en cara lateral)",
+      "b": "Monoparesia derecha del miembro inferior (lesión del giro paracentral anterior izquierdo)",
+      "c": "Hemiplejía derecha sin predominio (lesión difusa de toda el área motora izquierda)",
+      "d": "Paresia bilateral de miembros inferiores (la ACA irriga ambas caras mediales)"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-7B muestra que 'Las áreas del miembro inferior y del pie se localizan en las caras mediales del hemisferio, en los giros paracentral anterior (motor) y paracentral posterior (sensitivo)'. Haines ilustra en la figura 2-8 un infarto ACA izquierdo que 'afecta a las áreas corticales del miembro inferior... puesto que la lesión se halla en el hemisferio izquierdo, los déficits aparecen en el lado derecho del paciente'. Por tanto: monoparesia derecha del miembro inferior.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, figs. 2-7B y 2-8, págs. 41-42"
+  },
+  {
+    "id": 13,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Somatotopía cortical – Regla de los tercios",
+    "imagen_referencia": "Figura 2-7A — Cara lateral del hemisferio con organización somatotópica",
+    "pregunta": "La figura 2-7A de Haines muestra la somatotopía de los giros precentral y poscentral. Usando la 'regla de los tercios' descrita por Haines, ¿qué región corporal está representada en el tercio lateral de estos giros, visible en la superficie convexa del hemisferio?",
+    "opciones": {
+      "a": "Miembro inferior y pie",
+      "b": "Tronco y cadera",
+      "c": "Área de la cara",
+      "d": "Miembro superior y mano"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines describe la regla mnemotécnica: 'un tercio lateral que representa el área de la cara, un tercio medio que representa el miembro superior y la mano... y un tercio medial que representa el tronco y la cadera'. El área de la cara ocupa el tercio lateral, que es la porción más visible en la superficie convexa del hemisferio, adyacente al surco lateral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-7A, pág. 41"
+  },
+  {
+    "id": 14,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Corteza visual – Surco calcarino",
+    "imagen_referencia": "Figura 2-7B — Cara medial del hemisferio con surco calcarino y representación visual",
+    "pregunta": "La figura 2-7B de Haines muestra la representación de los campos visuales en la corteza calcarina. Un paciente con un meningioma occipital que comprime la corteza debajo del surco calcarino izquierdo presentará pérdida del campo visual en:",
+    "opciones": {
+      "a": "Cuadrante superior derecho de ambos ojos (cuadrantanopsia homónima superior derecha)",
+      "b": "Cuadrante inferior derecho de ambos ojos (cuadrantanopsia homónima inferior derecha)",
+      "c": "Todo el campo visual derecho (hemianopsia homónima derecha completa)",
+      "d": "Cuadrante nasal izquierdo exclusivamente (hemianopsia temporal izquierda)"
+    },
+    "respuesta_correcta": "a",
+    "justificacion": "Haines indica en la figura 2-7B que 'el cuadrante visual superior se encuentra en la corteza debajo del surco calcarino'. Una lesión izquierda debajo del surco calcarino comprometería la representación del cuadrante superior derecho (por la decusación en el quiasma óptico y el cruzamiento de fibras, las lesiones del hemisferio izquierdo afectan el campo visual derecho). Por tanto: cuadrantanopsia homónima superior derecha.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-7B, pág. 41"
+  },
+  {
+    "id": 15,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Infarto ACA – Imagen y correlación clínica",
+    "imagen_referencia": "Figura 2-8 — Visión dorsal con RM e infarto ACA izquierdo",
+    "pregunta": "La figura 2-8 de Haines muestra una RM (inversión-recuperación inversa) y TC en visión dorsal donde se aprecia un área de infarto del territorio de la arteria cerebral anterior izquierda. Un interno de medicina señala que el paciente de esa imagen tendría déficits del miembro inferior izquierdo. ¿Es correcta esa interpretación?",
+    "opciones": {
+      "a": "Sí, porque el área infartada está en el hemisferio izquierdo y las fibras corticoespinales no decusan",
+      "b": "No, Haines indica que la lesión en el hemisferio izquierdo produce déficits en el lado derecho del paciente",
+      "c": "Sí, porque la ACA izquierda irriga la cara medial del hemisferio izquierdo y el miembro inferior ipsilateral",
+      "d": "No, porque el infarto ACA afecta principalmente la cara y el brazo contralateral, no el miembro inferior"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines precisa en la descripción de la figura 2-8 que el área infartada 'afecta a las áreas corticales del miembro inferior, la cadera y posiblemente el tronco inferior; puesto que la lesión se halla en el hemisferio izquierdo, los déficits aparecen en el lado derecho del paciente'. Las vías corticoespinales decusan en la pirámide bulbar, por lo que lesiones del hemisferio izquierdo producen déficit en el lado derecho.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-8, pág. 42"
+  },
+  {
+    "id": 16,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arterias cerebrales – Patrones de distribución dorsal",
+    "imagen_referencia": "Figura 2-9 — Visión dorsal con ACA, ACM y ACP",
+    "pregunta": "La figura 2-9 de Haines muestra la visión dorsal de los hemisferios cerebrales con los territorios de la ACA, ACM y ACP. Al comparar esta figura con el infarto ACA de la figura 2-8, ¿qué territorio vascular visible en la superficie dorsal queda afectado en la corteza del miembro inferior?",
+    "opciones": {
+      "a": "El territorio de la arteria cerebral media en su distribución sobre la convexidad lateral",
+      "b": "El territorio de la arteria cerebral anterior que irriga la cara medial parasagital",
+      "c": "El territorio de la arteria cerebral posterior en la corteza occipital medial",
+      "d": "El territorio de la arteria coroidea anterior en la cápsula interna"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-9 de Haines muestra los patrones de distribución de las tres arterias cerebrales principales vistas desde arriba. La ACA irriga la corteza parasagital medial, que es donde se localiza la representación del miembro inferior (giros paracentrales). El infarto ACA de la figura 2-8 compromete exactamente este territorio parasagital medial visible en la visión dorsal.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, figs. 2-8 y 2-9, págs. 42-43"
+  },
+  {
+    "id": 17,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Giros y surcos en cara lateral – RM correlativa",
+    "imagen_referencia": "Figura 2-11 — Cara lateral del hemisferio izquierdo con RM inversión-recuperación",
+    "pregunta": "La figura 2-11 de Haines presenta la cara lateral del hemisferio cerebral izquierdo y una RM de inversión-recuperación correlativa. ¿En qué localización se sitúa el campo visual frontal según esta figura?",
+    "opciones": {
+      "a": "En la porción opercular del giro frontal inferior (área 44), adyacente al surco lateral",
+      "b": "En la porción inferior del giro frontal medio, adyacente al giro precentral (área 6)",
+      "c": "En la precuña, cara medial del lóbulo parietal",
+      "d": "En el giro temporal superior, anterior al giro de Heschl"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la descripción de la figura 2-11 que 'El campo visual frontal se localiza principalmente en el área inferior del giro frontal medio, adyacente al giro precentral'. Esta es el área 8 de Brodmann, que controla los movimientos voluntarios de los ojos (sacadas). Una lesión aquí produce desviación de la mirada hacia el lado de la lesión.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-11, pág. 45"
+  },
+  {
+    "id": 18,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria cerebral media – Segmentos M2-M4",
+    "imagen_referencia": "Figura 2-12 — Cara lateral del hemisferio con patrón de ramificación de la ACM",
+    "pregunta": "La figura 2-12 de Haines muestra la ramificación de la arteria cerebral media. Un angiograma cerebral de un paciente con ictus muestra oclusión del segmento M4. Según lo descrito en esta figura, ¿qué territorio cortical se vería afectado?",
+    "opciones": {
+      "a": "Corteza insular, en la profundidad del surco lateral",
+      "b": "Superficie interna de los opérculos frontal y parietal",
+      "c": "Cara lateral del hemisferio, ramas terminales sobre la superficie convexa",
+      "d": "Troncos superior e inferior antes de la bifurcación en la ínsula"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines describe en la figura 2-12 que 'estas ramas [M2 y M3], cuando se observan en la superficie del hemisferio, representan el segmento M4'. El segmento M4 corresponde a las ramas terminales de la ACM sobre la cara lateral del hemisferio. Los segmentos M2 van por la corteza insular, M3 por la superficie interna de los opérculos, y M4 emerge sobre la superficie convexa lateral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-12, pág. 46"
+  },
+  {
+    "id": 19,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Encéfalo cara ventral – Relaciones del mesencéfalo",
+    "imagen_referencia": "Figura 2-14 — Visión inferior (ventral) con RM potenciadas en T1 y T2",
+    "pregunta": "La figura 2-14 de Haines muestra la cara ventral del encéfalo con dos RM correlativas. Se destaca la relación del mesencéfalo con estructuras adyacentes. Un paciente con hernia transtentorial presenta parálisis del III par craneal. ¿Qué estructura temporal está directamente relacionada con la compresión del nervio oculomotor en esta hernia, visible en la figura 2-14?",
+    "opciones": {
+      "a": "El hipocampo medial que comprime el pedúnculo cerebral",
+      "b": "El uncus del lóbulo temporal que comprime el nervio oculomotor",
+      "c": "El giro parahipocampal que comprime el tracto óptico",
+      "d": "La amígdala que hernia hacia el agujero magno"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines destaca en la descripción de la figura 2-14 la relación entre 'el mesencéfalo y las estructuras circundantes (cerebelo, cara medial del lóbulo temporal, uncus [en relación con la hernia tentorial], hipotálamo y tracto óptico)'. En la hernia transtentorial el uncus del lóbulo temporal desciende a través del tentorio y comprime directamente el nervio oculomotor, causando midriasis y parálisis ocular.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-14, pág. 48"
+  },
+  {
+    "id": 20,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria cerebral posterior – Segmentos P1-P4",
+    "imagen_referencia": "Figura 2-15 — Cara ventral mostrando segmentos P1-P4 de la ACP",
+    "pregunta": "La figura 2-15 de Haines muestra la cara ventral del hemisferio con los segmentos P1 a P4 de la arteria cerebral posterior. Un aneurisma del segmento P1 izquierdo podría comprimir un nervio craneal adyacente visible en esta perspectiva. ¿Cuál?",
+    "opciones": {
+      "a": "Nervio troclear (IV), que emerge del colículo inferior",
+      "b": "Nervio oculomotor (III), que sale entre la ACP (P1) y la arteria cerebelosa superior",
+      "c": "Nervio abducens (VI), en la unión pontobulbar",
+      "d": "Nervio trigémino (V), en la cara lateral del puente"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-20 que 'el nervio oculomotor sale entre las arterias cerebelosa superior y cerebral posterior (segmento P1 de la arteria cerebral posterior). En este punto, puede ser lesionado por un aneurisma originado en la bifurcación basilar o en la arteria comunicante posterior'. Esta relación anatómica también es claramente visible en la figura 2-15, que muestra la cara ventral del encéfalo.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, figs. 2-15 y 2-20, págs. 49, 53-54"
+  },
+  {
+    "id": 21,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cuarto ventrículo – Visión superior y tamaño",
+    "imagen_referencia": "Figura 2-17 — Cara ventral con dos RM potenciadas en T1 (diferentes planos axiales)",
+    "pregunta": "La figura 2-17 de Haines presenta dos RM en T1 del cuarto ventrículo que muestran diferencias de tamaño del mismo. Haines explica que el mayor espacio observado en la RM de la derecha se debe a:",
+    "opciones": {
+      "a": "Hidrocefalia obstructiva por estenosis del acueducto de Silvio",
+      "b": "Un plano axial ligeramente inferior a través del puente, sin pedúnculos cerebelosos superiores",
+      "c": "Atrofia del vermis cerebeloso por degeneración alcohólica",
+      "d": "Compresión extrínseca por un schwannoma vestibular"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines explica en la figura 2-17 que 'El mayor espacio observado en la RM de la derecha es representativo de un plano axial ligeramente inferior a través del puente, cuando se compara con la RM de la izquierda, que representa un plano axial ligeramente más superior. Esta última está delimitada por los pedúnculos cerebelosos superiores'. Esta aclaración es fundamental para no confundir variaciones normales de plano con patología.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-17, pág. 51"
+  },
+  {
+    "id": 22,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Círculo arterial de Willis – Visión ventral",
+    "imagen_referencia": "Figura 2-18 — Cara ventral mostrando el círculo arterial cerebral (de Willis)",
+    "pregunta": "La figura 2-18 de Haines muestra el círculo arterial cerebral (de Willis) en su cara ventral. ¿Cuáles son los dos sistemas arteriales principales que forman este círculo según Haines?",
+    "opciones": {
+      "a": "Sistema de la arteria basilar y sistema de la arteria comunicante anterior",
+      "b": "Sistema de la carótida interna y sistema vertebrobasilar",
+      "c": "Sistema de la arteria cerebral anterior y sistema de la arteria cerebral posterior",
+      "d": "Sistema carotídeo externo y sistema yugular interno"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-18 que el patrón arterial ventral del encéfalo es 'creado por el sistema de la carótida interna y el sistema vertebrobasilar'. El círculo de Willis une ambos sistemas mediante las arterias comunicantes anterior y posterior, proporcionando circulación colateral entre los territorios carotídeo y vertebrobasilar.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-18, pág. 52"
+  },
+  {
+    "id": 23,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Nervios craneales en cara ventral del tronco",
+    "imagen_referencia": "Figura 2-20 — Cara inferior detallada del diencéfalo y tronco del encéfalo con NCIII-XII",
+    "pregunta": "La figura 2-20 de Haines muestra la cara inferior del tronco del encéfalo destacando los puntos de emergencia de los nervios craneales III a XII. Un paciente con lesión compacta en la unión pontobulbar izquierda presenta déficits de los nervios VI, VII y VIII. ¿Cuál es la explicación anatómica correcta según Haines?",
+    "opciones": {
+      "a": "Estos nervios emergen ampliamente distribuidos por toda la cara dorsal del tronco del encéfalo",
+      "b": "Los nervios craneales VI a XII 'ocupan un área compacta en la cara inferior del puente y la parte lateral de la médula oblongada'",
+      "c": "Los nervios VI y VII emergen del mesencéfalo, mientras que el VIII lo hace del bulbo",
+      "d": "Estos nervios están protegidos en el ángulo pontocerebeloso y raramente se lesionan juntos"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines señala en la figura 2-20 que 'los nervios craneales VI a XII ocupan un área compacta en la cara inferior del puente y la parte lateral de la médula oblongada. Las lesiones en esta zona pueden producir varios déficits en los nervios craneales, y posiblemente otros déficits'. Esta concentración anatómica explica por qué una lesión focal puede afectar múltiples nervios craneales simultáneamente.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-20, pág. 54"
+  },
+  {
+    "id": 24,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria laberíntica – Origen y variantes",
+    "imagen_referencia": "Figura 2-21 — Cara ventral del tronco con sistema vertebrobasilar y círculo de Willis",
+    "pregunta": "La figura 2-21 de Haines muestra el sistema vertebrobasilar. Un paciente joven presenta súbitamente vértigo severo, nistagmo, acúfenos y sordera unilateral. El estudio angiotomográfico revela oclusión de la arteria laberíntica izquierda. Según los datos de origen de esta arteria que describe Haines, ¿de cuál arteria se origina con mayor frecuencia?",
+    "opciones": {
+      "a": "De la arteria basilar directamente (85% de los casos)",
+      "b": "De la arteria cerebelosa inferior anterior (ACIA) en el 85% de los casos",
+      "c": "De la arteria cerebelosa inferior posterior (ACIP) en el 75% de los casos",
+      "d": "De la arteria vertebral homolateral en el 90% de los casos"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-21 que 'la arteria laberíntica a veces puede ramificarse de la basilar (derecha, un 15% de las veces), con mayor frecuencia se origina de la arteria cerebelosa inferior anterior (izquierda, un 85% de casos)'. La arteria laberíntica irriga el oído interno; su oclusión causa la tríada clásica de vértigo, acúfenos y sordera neurosensorial ipsilateral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-21, pág. 55"
+  },
+  {
+    "id": 25,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Ángulo pontocerebeloso – Tumores y nervios craneales",
+    "imagen_referencia": "Figura 2-22 — Cara lateral izquierda del tronco con ángulo pontocerebeloso (APC)",
+    "pregunta": "La figura 2-22 de Haines muestra el ángulo pontocerebeloso (APC) izquierdo y los nervios craneales relacionados. Un paciente presenta parálisis facial periférica izquierda y sordera neurosensorial izquierda. La imagen revela una masa de 2.5 cm en el APC que también compromete el nervio trigémino. ¿Cuál es el diagnóstico más probable según los datos de Haines?",
+    "opciones": {
+      "a": "Meningioma del APC (5-10%)",
+      "b": "Colesteatoma o quiste epidermoide del APC",
+      "c": "Schwannoma vestibular, que es la lesión más frecuente del APC (85%)",
+      "d": "Neurofibroma del nervio facial, segunda causa más frecuente"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines indica en la figura 2-22 que 'El schwannoma vestibular es la lesión más frecuente del APC (un 85%), seguida de lejos por el meningioma con una tasa de aproximadamente el 5-10%'. Además, Haines precisa que 'las lesiones especialmente grandes (en general > 2 cm) en esta zona pueden extenderse hacia delante y afectar al nervio trigémino con déficits sensitivos apropiados', lo que explica el compromiso trigeminal en este caso.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-22, pág. 56"
+  },
+  {
+    "id": 26,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Base del cráneo – Agujeros y nervios craneales",
+    "imagen_referencia": "Figura 2-23 — Cara interna del cráneo con agujeros y nervios craneales",
+    "pregunta": "La figura 2-23 de Haines muestra la base del cráneo con sus agujeros. Un tumor del agujero yugular derecho causará déficits de los nervios craneales que lo atraviesan. ¿Cuáles son los nervios principalmente afectados por una lesión en este agujero según Haines?",
+    "opciones": {
+      "a": "Nervios oculomotor (III), troclear (IV) y abducens (VI)",
+      "b": "Nervios glosofaríngeo (IX), vago (X) y accesorio (XI)",
+      "c": "Nervios facial (VII) y vestibulococlear (VIII)",
+      "d": "Nervio hipogloso (XII) y nervio espinal accesorio (XI)"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-23 que 'los tumores del agujero yugular (principalmente los nervios glosofaríngeo, vago y accesorio)'. Los nervios IX, X y XI atraviesan conjuntamente el agujero yugular. Los nervios VII y VIII pasan por el conducto auditivo interno. Esta distinción anatómica es clave para el diagnóstico diferencial de los síndromes de agujero yugular (síndrome de Vernet).",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-23, pág. 57"
+  },
+  {
+    "id": 27,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Síndrome de la arteria coroidea anterior",
+    "imagen_referencia": "Figura 2-25 — Cara inferior del diencéfalo y tracto óptico",
+    "pregunta": "La figura 2-25 de Haines muestra la visión inferior del diencéfalo, destacando la relación del tracto óptico con el pie peduncular. Según los datos de esta figura, ¿cuál es la tríada clínica clásica del síndrome de la arteria coroidea anterior descrita por Haines?",
+    "opciones": {
+      "a": "Hemiplejía contralateral + hemianestesia contralateral + afasia (si es hemisferio dominante)",
+      "b": "Hemiplejía contralateral (lesión del pie peduncular) + hemianopsia contralateral (lesión del tracto óptico)",
+      "c": "Paresia ipsilateral del III par + hemiparesia contralateral + hemiataxia",
+      "d": "Hemiplejía pura sin alteraciones sensitivas ni visuales (síndrome lacunar)"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines precisa en la figura 2-25 que 'Los déficits del síndrome de la arteria coroidea anterior comprenden una hemiplejía contralateral (lesión del pie peduncular) y una hemianopsia contralateral (lesión del tracto óptico)'. La arteria coroidea anterior irriga estas dos estructuras adyacentes, por lo que su oclusión produce esta combinación clínica característica.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-25, pág. 59"
+  },
+  {
+    "id": 28,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Quiste coloide – RM sagital y hidrocefalia",
+    "imagen_referencia": "Figura 2-26 — RM sagital T1: cerebro normal vs. quiste coloide con hidrocefalia",
+    "pregunta": "La figura 2-26 de Haines compara dos RM sagitales en T1: una normal y una con quiste coloide en el agujero interventricular. Al comparar ambas imágenes, ¿qué cambio ventricular y del cuerpo calloso se observa en el paciente con quiste coloide?",
+    "opciones": {
+      "a": "Colapso del ventrículo lateral con engrosamiento del cuerpo calloso",
+      "b": "Ventrículo lateral dilatado con consiguiente adelgazamiento del cuerpo calloso",
+      "c": "Obliteración del tercer ventrículo por el quiste sin cambios en los ventrículos laterales",
+      "d": "Asimetría de los ventrículos laterales sin cambios en el cuerpo calloso"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-26 que 'La RM de abajo es de un paciente con un pequeño quiste coloideo en el agujero interventricular. En comparación con la RM de arriba, obsérvese el ventrículo lateral dilatado con el consiguiente adelgazamiento del cuerpo calloso'. El quiste obstruye el foramen de Monro, causando hidrocefalia obstructiva con dilatación del ventrículo lateral ipsilateral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-26, pág. 60"
+  },
+  {
+    "id": 29,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Quiste coloide – Presentación clínica",
+    "imagen_referencia": "Figura 2-26 — RM sagital con quiste coloide y texto clínico asociado",
+    "pregunta": "La figura 2-26 de Haines presenta el caso de un quiste coloide. Un paciente adulto de 35 años consulta por cefalea posicional que empeora al agacharse, episodios de pérdida de fuerza en miembros inferiores al flexionar el cuello, y alteraciones de memoria. El texto de Haines indica que el quiste coloide 'suele descubrirse en la edad adulta'. ¿Cuál de los siguientes mecanismos fisiopatológico explica las manifestaciones variables?",
+    "opciones": {
+      "a": "Compresión directa del parénquima hipocámpico por el quiste en expansión",
+      "b": "Afectación intermitente del flujo de LCR a través de los agujeros interventriculares (hidrocefalia obstructiva intermitente)",
+      "c": "Invasión tumoral del tercer ventrículo con destrucción del hipotálamo",
+      "d": "Ruptura periódica del quiste con liberación de material mucoso al LCR"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines explica que el quiste coloide 'suele descubrirse en la edad adulta, cuando hay afectación del flujo de LCR a través de los agujeros interventriculares (hidrocefalia obstructiva)'. Los síntomas intermitentes se deben a que el quiste puede moverse con los cambios posturales, obstruyendo y liberando el agujero de Monro de forma variable. Los síntomas incluyen 'cefalea, marcha inestable, debilidad de los miembros inferiores, trastornos visuales o somatosensitivos, y/o alteraciones de la personalidad o confusión'.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-26, pág. 60"
+  },
+  {
+    "id": 30,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Segmentos ACA – Visión sagital",
+    "imagen_referencia": "Figura 2-27 — RM sagital con ACA y ACP y sus segmentos",
+    "pregunta": "La figura 2-27 de Haines muestra una RM sagital con los segmentos de la ACA. Un aneurisma se localiza en el segmento A3 (precalloso) de la ACA izquierda. Según la nomenclatura de Haines, ¿qué segmento se localiza entre la bifurcación de la carótida interna y la arteria comunicante anterior?",
+    "opciones": {
+      "a": "A2 (infracalloso)",
+      "b": "A1 (precomunicante)",
+      "c": "A3 (precalloso)",
+      "d": "A4 (supracalloso)"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-27 que 'La ACA consta de los segmentos A1 (precomunicante), A2 (infracalloso), A3 (precalloso) y A4 + A5 (supracalloso + poscalloso)'. El A1 va 'entre la bifurcación de la carótida interna y la arteria comunicante anterior'. Esta nomenclatura es fundamental para la neurorradiología intervencionista y la planificación quirúrgica de aneurismas.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-27, pág. 61"
+  },
+  {
+    "id": 31,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Ángulo venoso – Venas cerebrales internas",
+    "imagen_referencia": "Figura 2-28 — RM sagital con senos venosos y venas cerebrales",
+    "pregunta": "La figura 2-28 de Haines muestra en visión sagital la localización de senos venosos y venas. ¿Cómo se denomina la unión entre la vena talamoestriada superior y la vena cerebral interna visible en esta figura?",
+    "opciones": {
+      "a": "Confluencia de los senos (prensa de Herófilo)",
+      "b": "Ángulo venoso",
+      "c": "Plexo coroideo de Galeno",
+      "d": "Anastomosis de Trolard"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-28 que 'La continuación de la vena talamoestriada superior (también llamada vena terminal por su proximidad a la estría terminal) con la vena cerebral interna es el ángulo venoso'. Este punto anatómico es un hito neurorradiológico importante para identificar la posición del agujero interventricular en las angiografías de fase venosa.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-28, pág. 61"
+  },
+  {
+    "id": 32,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Corteza visual – Surco calcarino en RM sagital",
+    "imagen_referencia": "Figura 2-29 — RM sagital T1 con giros y surcos mediales del hemisferio",
+    "pregunta": "La figura 2-29 de Haines muestra una RM sagital T1 con las estructuras corticales mediales. Haines indica que 'la corteza visual primaria se localiza en cualquier elevación del surco calcarino'. ¿Dónde se localiza el extremo terminal medial del surco central en esta proyección?",
+    "opciones": {
+      "a": "Sobre el lóbulo occipital, adyacente al surco parietooccipital",
+      "b": "Encima del esplenio del cuerpo calloso",
+      "c": "En la cara lateral del hemisferio, a nivel del vértice",
+      "d": "Sobre la precuña, anterior al surco parietooccipital"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines señala en la descripción de la figura 2-29 que 'el extremo terminal medial del surco central está encima del esplenio del cuerpo calloso'. Esta observación 'ilustra claramente el hecho de que las cortezas somatomotora (giro paracentral anterior) y somatosensitiva (giro paracentral posterior) primarias para el miembro inferior tengan una localización algo caudal en la cara medial del hemisferio'.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-29, pág. 62-63"
+  },
+  {
+    "id": 33,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Fosa romboidal – Suelo del cuarto ventrículo",
+    "imagen_referencia": "Figura 2-31 — Visión dorsal del tronco del encéfalo: fosa romboidal",
+    "pregunta": "La figura 2-31 de Haines muestra el suelo del cuarto ventrículo (fosa romboidal). El colículo facial es una elevación visible en el suelo del cuarto ventrículo. ¿Qué dos estructuras forman el colículo facial según Haines?",
+    "opciones": {
+      "a": "El núcleo del nervio craneal V y las fibras del nervio facial",
+      "b": "El núcleo del nervio abducens (VI) subyacente y la rodilla interna del nervio facial (VII)",
+      "c": "Los núcleos vestibulares y el fascículo longitudinal medial",
+      "d": "El núcleo del nervio hipogloso (XII) y el tracto corticoespinal"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-31 que 'El colículo facial está formado por el núcleo del nervio abducens subyacente y la rodilla interna del nervio facial'. Esta relación anatómica explica por qué lesiones pontinas bajas que afectan el colículo facial producen simultáneamente parálisis del VI par (parálisis de la mirada lateral) y parálisis del VII par (parálisis facial periférica ipsilateral).",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-31, pág. 64"
+  },
+  {
+    "id": 34,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Tubérculo trigeminal – Médula oblongada",
+    "imagen_referencia": "Figura 2-31 — Visión dorsal del tronco: tubérculo trigeminal en médula oblongada",
+    "pregunta": "La figura 2-31 de Haines identifica el tubérculo trigeminal en la cara lateral de la médula oblongada, justo por debajo del óbex. Este tubérculo recibe su nombre porque representa:",
+    "opciones": {
+      "a": "El punto de emergencia de la raíz sensitiva del nervio trigémino",
+      "b": "La representación superficial del tracto trigeminoespinal y del núcleo subyacente",
+      "c": "El área de sinapsis entre el tálamo y la corteza somatosensitiva primaria",
+      "d": "La proyección superficial del ganglio de Gasser en el interior del cráneo"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines define en la figura 2-31 que 'El tubérculo trigeminal se llama así porque es la representación superficial del tracto trigeminoespinal y del núcleo subyacente en la cara lateral de la médula oblongada, justo por debajo del nivel del óbex'. Tiene importancia clínica porque lesiones de la médula oblongada lateral (síndrome de Wallenberg) afectan este núcleo, causando pérdida ipsilateral del dolor y temperatura en la cara.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-31, pág. 64"
+  },
+  {
+    "id": 35,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Pedúnculo cerebeloso inferior – Componentes",
+    "imagen_referencia": "Figura 2-31 — Visión dorsal mostrando pedúnculo cerebeloso inferior",
+    "pregunta": "La figura 2-31 de Haines muestra la región del pedúnculo cerebeloso inferior. Según Haines, ¿de qué dos estructuras está compuesto el pedúnculo cerebeloso inferior?",
+    "opciones": {
+      "a": "Cuerpo restiforme + cuerpo yuxtarrestiforme",
+      "b": "Fibras pontocerebelosas + fibras olivocerebelosas",
+      "c": "Tracto espinocerebeloso anterior + tracto espinocerebeloso posterior",
+      "d": "Núcleo dentado + fibras cerebelovestibulares"
+    },
+    "respuesta_correcta": "a",
+    "justificacion": "Haines indica en la figura 2-31 que el pedúnculo cerebeloso inferior 'está compuesto por el cuerpo restiforme más el cuerpo yuxtarrestiforme, que contiene fibras que conectan entre sí el área vestibular en el suelo lateral del cuarto ventrículo y estructuras cerebelosas (corteza y núcleos)'.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-31, pág. 64"
+  },
+  {
+    "id": 36,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Suelo del IV ventrículo – Signos y síntomas de lesión",
+    "imagen_referencia": "Figura 2-34 — Suelo del cuarto ventrículo (fosa romboidal) con estructuras adyacentes",
+    "pregunta": "La figura 2-34 de Haines muestra el suelo del cuarto ventrículo con todas sus eminencias. Un paciente con ependimoma del cuarto ventrículo que comprime el trígono del nervio hipogloso derecho presentará:",
+    "opciones": {
+      "a": "Parálisis del VI par craneal con desviación de la mirada ipsilateral",
+      "b": "Parálisis del XII par craneal con desviación de la lengua hacia la derecha al protruirla",
+      "c": "Parálisis del X par craneal con disfonía y disfagia",
+      "d": "Parálisis del VII par craneal con parálisis facial periférica"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-34 que 'el trígono del nervio hipogloso por el núcleo del nervio hipogloso subyacente'. Una lesión del trígono del nervio hipogloso derecho comprometería el núcleo del XII par craneal derecho, produciendo parálisis ipsilateral de la hemilengua con desviación de la lengua hacia el lado lesionado (derecho) al protruirla, debido a la acción no opuesta del geniogloso contralateral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-34, pág. 67"
+  },
+  {
+    "id": 37,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria espinal posterior – Origen y variantes",
+    "imagen_referencia": "Figura 2-21 y 2-35 — Sistema vertebrobasilar y tronco del encéfalo lateral",
+    "pregunta": "Las figuras 2-21 y 2-35 de Haines muestran el origen de la arteria espinal posterior. Según los datos porcentuales que presenta Haines, ¿cuál es el origen más frecuente de la arteria espinal posterior?",
+    "opciones": {
+      "a": "Rama de la arteria vertebral en el 75% de los casos",
+      "b": "Rama de la arteria cerebelosa inferior posterior (ACIP) en el 75% de los casos",
+      "c": "Rama de la arteria basilar en el 60% de los casos",
+      "d": "Rama de la arteria cerebelosa inferior anterior (ACIA) en el 85% de los casos"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-21 que 'La arteria espinal posterior normalmente se origina de la arteria cerebelosa inferior posterior (izquierda, un 75% de casos), pero puede hacerlo de la arteria vertebral (derecha, un 25% de personas)'. En la figura 2-35, las posiciones aproximadas de la arteria espinal posterior se muestran con líneas de puntos cuando se origina de la arteria vertebral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, figs. 2-21 y 2-35, págs. 55, 68"
+  },
+  {
+    "id": 38,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cerebelo – Visión macroscópica y lóbulos",
+    "imagen_referencia": "Figura 2-37A, B, C, D, E, F, G — Visiones del cerebelo con RM correlativas",
+    "pregunta": "La figura 2-37 de Haines muestra las visiones superior, inferior e inferior del cerebelo con RM correlativas en T1. Se observa la amígdala cerebelosa en la figura 2-37F correlacionada con una RM axial. ¿En qué cara del cerebelo se localiza la amígdala cerebelosa?",
+    "opciones": {
+      "a": "Superficie superior, adyacente al pedúnculo cerebeloso superior",
+      "b": "Superficie inferior, visible en la figura 2-37F",
+      "c": "Cara anterior, en contacto con el tronco del encéfalo",
+      "d": "Superficie medial, en el vermis inferior"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines indica en la descripción de la figura 2-37 que 'Las estructuras que se ven en la superficie inferior del cerebelo, como la amígdala (F), se correlacionan con una RM axial (transversal) realizada a un nivel comparable'. La amígdala (tonsila) cerebelosa es clínicamente relevante por su papel en la hernia amigdalina a través del agujero magno en la hipertensión intracraneal.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-37F, pág. 70"
+  },
+  {
+    "id": 39,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cerebelo – Lobulillos del vermis (método de Larsell)",
+    "imagen_referencia": "Figura 2-38A — Visión sagital del cerebelo con lobulillos I-X del vermis",
+    "pregunta": "La figura 2-38A de Haines muestra el cerebelo en corte sagital con los lobulillos I a X del vermis. Según el método de Larsell descrito por Haines, ¿cuál es la porción del vermis del lóbulo floculonodular?",
+    "opciones": {
+      "a": "Lobulillos I a V",
+      "b": "Lobulillos VI a IX",
+      "c": "Lobulillo X (el nódulo)",
+      "d": "Lobulillos VIII y IX (la úvula y la pirámide del vermis)"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines especifica en la figura 2-38 que 'Los lobulillos I a V son las porciones del vermis del lóbulo anterior; los lobulillos VI a IX son las porciones del vermis del lóbulo posterior, y el lobulillo X (el nódulo) es la porción del vermis del lóbulo floculonodular'. El lóbulo floculonodular es la parte filogenetéticamente más antigua del cerebelo (arquicerebelo) y está relacionado con el equilibrio y la función vestibular.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-38, pág. 72"
+  },
+  {
+    "id": 40,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Cerebelo – RM sagital T1 y T2 correlativas",
+    "imagen_referencia": "Figura 2-38A, B, C — Muestra macroscópica y RM sagital T1/T2 del cerebelo",
+    "pregunta": "La figura 2-38 de Haines compara la muestra macroscópica sagital del cerebelo (A) con RM sagitales en T1 (B) y T2 (C). ¿Qué observación metodológica hace Haines sobre estas imágenes comparativas?",
+    "opciones": {
+      "a": "Las diferencias en la señal de T1 y T2 impiden identificar los lobulillos cerebelosos individualmente",
+      "b": "Existen 'sorprendentes semejanzas' entre la muestra macroscópica y las RM en ambas secuencias",
+      "c": "La RM en T2 es superior para identificar los lóbulos cerebelosos en comparación con la T1",
+      "d": "La muestra macroscópica muestra más detalle que cualquier secuencia de RM disponible"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines destaca en la descripción de la figura 2-38 que 'Obsérvense las sorprendentes semejanzas entre la muestra macroscópica (A) y una proyección sagital media del cerebelo en las RM potenciadas en T1 (B) y en T2 (C)'. Este principio pedagógico, correlacionar la anatomía macroscópica con la imagen clínica, es el enfoque metodológico central de todo el libro de Haines.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-38, pág. 72"
+  },
+  {
+    "id": 41,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Nervio troclear – Emergencia del tronco",
+    "imagen_referencia": "Figura 2-39 — Cara lateral del tronco con colículos y nervio troclear",
+    "pregunta": "La figura 2-39 de Haines muestra la cara lateral del tronco del encéfalo con los colículos y el nervio troclear. El nervio troclear es el único nervio craneal que emerge por la cara dorsal del tronco del encéfalo. ¿Con qué estructura anatómica coexiste en ese nivel, también visible en la figura 2-39?",
+    "opciones": {
+      "a": "Con los colículos superiores y el pie del pedúnculo cerebral",
+      "b": "Con los colículos inferiores, la salida del nervio troclear y el pie del pedúnculo cerebral",
+      "c": "Con el tubérculo cuadrigémino anterior y la raíz del nervio trigémino",
+      "d": "Con el suelo del cuarto ventrículo y el trígono del nervio vago"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "La figura 2-39 de Haines muestra específicamente 'la visión lateral del tronco del encéfalo que muestra los colículos superior e inferior, la salida del nervio troclear y el pie del pedúnculo cerebral'. El nervio troclear (IV) emerge justo por debajo del colículo inferior en la cara dorsal del mesencéfalo, y rodea al tronco para alcanzar la fisura orbitaria superior.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-39, pág. 73"
+  },
+  {
+    "id": 42,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Corteza insular – Giros largos y cortos",
+    "imagen_referencia": "Figura 2-40 — Cara lateral del hemisferio con opérculos retirados exponiendo la ínsula",
+    "pregunta": "La figura 2-40 de Haines muestra la corteza insular expuesta tras retirar los opérculos frontal y parietal. ¿Qué estructuras características de la corteza insular son visibles en esta figura y se correlacionan con las RM sagitales mostradas?",
+    "opciones": {
+      "a": "El giro temporal transverso (de Heschl) y las fibras arqueadas",
+      "b": "Los giros largos y cortos de la ínsula, y el surco central de la ínsula",
+      "c": "El surco circular de la ínsula y las porciones opercular y triangular del giro frontal inferior",
+      "d": "La cápsula extrema y la cápsula externa adyacentes a la ínsula"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-40 que 'Las estructuras características de la corteza insular (incluidos los giros largos y cortos, y el surco central de la ínsula) y las áreas inmediatamente adyacentes se ven con claridad en las dos RM realizadas en el plano sagital'. Los giros largos ocupan la porción posterior de la ínsula y los giros cortos la porción anterior, separados por el surco central de la ínsula.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-40, pág. 74"
+  },
+  {
+    "id": 43,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria cerebral media – Segmentos en la ínsula",
+    "imagen_referencia": "Figura 2-41 — Cara lateral del hemisferio con patrón M1-M4 sobre la ínsula",
+    "pregunta": "La figura 2-41 de Haines muestra la ramificación de la ACM en relación con la corteza insular. Según la descripción de esta figura, ¿dónde se observa la transición del segmento M1 al M2?",
+    "opciones": {
+      "a": "En la arteria comunicante anterior, al cruzar la línea media",
+      "b": "En el limen de la ínsula (entrada a la corteza insular), donde M1 se separa en troncos superior e inferior",
+      "c": "En el surco lateral superficial, al salir de la profundidad del surco",
+      "d": "En la bifurcación de la arteria carótida interna en el polígono de Willis"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-42 (correlativa a la 2-41) que 'El primer segmento de la ACM (M1) discurre lateralmente y se separa en los troncos superior e inferior en el limen de la ínsula (entrada a la corteza insular)'. Allí comienzan los segmentos M2 que transcurren por la superficie insular. Esta transición M1-M2 es un punto de referencia angiográfico importante.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, figs. 2-41 y 2-42, págs. 75-76"
+  },
+  {
+    "id": 44,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Vena cerebral media profunda y superficial",
+    "imagen_referencia": "Figura 2-42 — Corte transversal semiesquemático con arterias y venas de la ínsula",
+    "pregunta": "La figura 2-42 de Haines muestra un corte transversal de los hemisferios cerebrales con la vasculatura insular. ¿A cuál seno venoso drena la vena cerebral media superficial según este esquema?",
+    "opciones": {
+      "a": "Seno sagital superior",
+      "b": "Seno sigmoideo",
+      "c": "Seno cavernoso",
+      "d": "Seno recto"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines especifica en la figura 2-42 que 'La vena cerebral media superficial recoge sangre de la cara lateral del hemisferio y la drena en el seno cavernoso'. La vena cerebral media profunda, por su parte, 'recibe ramas pequeñas del área de la ínsula y se une a la vena cerebral anterior para formar la vena basal'. Estas diferencias de drenaje tienen implicaciones en la trombosis venosa cerebral.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-42, pág. 77"
+  },
+  {
+    "id": 45,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria cerebral posterior fetal – Variantes anatómicas",
+    "imagen_referencia": "Figura 2-43 — Desarrollo y variantes de la ACP fetal con muestra y angio-TC",
+    "pregunta": "La figura 2-43 de Haines muestra el desarrollo de la arteria cerebral posterior y sus variantes en el adulto, incluyendo muestras macroscópicas (D), RM (E) y angio-TC (F, G). ¿Qué porcentaje de adultos presenta una ACP fetal persistente según Haines?",
+    "opciones": {
+      "a": "5-8%",
+      "b": "22-25%",
+      "c": "45-50%",
+      "d": "10-12%"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines indica en la figura 2-43 que 'En un 22% a 25% de los sujetos adultos, el territorio irrigado por la ACP es perfundido principalmente por la ACI. Esto se debe a que el patrón fetal de la ACP que se origina de la ACI persiste en el adulto'. En la RM potenciada en T2 (E), 'puede seguirse la ACP desde la ACI hasta el lóbulo occipital (flechas), sin evidencia de ninguna conexión sustancial al segmento P1'.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-43, pág. 78-79"
+  },
+  {
+    "id": 46,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "ACA ácigos – Variante vascular",
+    "imagen_referencia": "Figura 2-43G — Angio-TC mostrando ACA ácigos (única)",
+    "pregunta": "La figura 2-43G de Haines muestra una variante vascular en la que un tronco único de la ACI origina ambas arterias cerebrales anteriores derecha e izquierda. Esta variante anatómica se denomina:",
+    "opciones": {
+      "a": "Arteria cerebral anterior duplicada o fenestrada",
+      "b": "ACA ácigos (única o impar)",
+      "c": "Arteria communicante anterior hipoplásica",
+      "d": "Arteria pericallosa accesoria"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-43 que en el mismo paciente con ACP fetal izquierda, 'un solo tronco de la ACI izquierda (G) origina ambas arterias cerebrales anteriores derecha e izquierda (ACA1 se convierte en la ACA derecha; ACA2 se convierte en la ACA izquierda). Esta es una ACA ácigos (única o impar)'. Esta variante es relevante porque los aneurismas en una ACA ácigos pueden afectar el territorio bilateral de la arteria cerebral anterior.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-43G, pág. 79"
+  },
+  {
+    "id": 47,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arteria de Percheron – Arteria talamoperforante única",
+    "imagen_referencia": "Figura 2-44 — Arterias talamoperforantes, patrones de origen y casos clínicos (TC y RM)",
+    "pregunta": "La figura 2-44 de Haines ilustra los patrones de origen de las arterias talamoperforantes y muestra casos clínicos con TC y RM (E, F, G). La denominada arteria de Percheron es un tronco único que irriga ambos tálamos. ¿Con qué frecuencia ocurre este patrón y cuál es su consecuencia clínica más grave?",
+    "opciones": {
+      "a": "Presente en el 42% de casos; produce infartos tálamo-capsulares unilaterales",
+      "b": "Presente en el 8% de casos; su oclusión puede causar coma por afectación bilateral del sistema activador reticular ascendente",
+      "c": "Presente en el 26% de casos; produce síndrome de Korsakoff bilateral",
+      "d": "Presente en el 20% de casos; causa hemianopsia homónima bilateral por infarto occipital"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines describe en la figura 2-44 que 'El patrón menos frecuente, pero quizá más problemático, es cuando un tronco único (que a veces se denomina arteria de Percheron) se origina de un P1 y se ramifica para irrigar ambos tálamos (D); esto se observa en un 8% de los casos'. Su oclusión puede 'afectar negativamente a la activación cortical y al conocimiento, y contribuir a la aparición de somnolencia, estupor o coma'. La figura muestra casos reales de TC y RM con infartos bilaterales talámicos.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-44, pág. 79-80"
+  },
+  {
+    "id": 48,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arterias lenticuloestriadas – Origen y patrones",
+    "imagen_referencia": "Figura 2-46 — Arterias estriadas laterales (lenticuloestriadas) con TC de lesión (E, F)",
+    "pregunta": "La figura 2-46 de Haines muestra los tres patrones de origen de las arterias lenticuloestriadas del segmento M1. Esta figura también ilustra con TC (F) la diferencia entre hemorragia lenticuloestriada y oclusión M1. Si un paciente presenta hemorragia hipertensiva en el putamen izquierdo con M1 permeable, ¿cuál es el territorio cortical que se preserva según este esquema?",
+    "opciones": {
+      "a": "El territorio de la ACA sobre la corteza parasagital medial",
+      "b": "La corteza cerebral distal irrigada por el segmento M1 principal, que permanece permeable",
+      "c": "La corteza del lóbulo occipital, irrigada por la ACP",
+      "d": "La corteza del cíngulo, irrigada por la arteria pericallosa"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines explica en la figura 2-46 que 'La hemorragia de las arterias lenticuloestriadas dentro del hemisferio, suponiendo que no haya ninguna oclusión del vaso M1 principal, sino sólo una lesión de sus ramas, se traduce en una lesión dentro del hemisferio con preservación de la irrigación (M1 es permeable) a la corteza cerebral (F, lesión a la derecha)'. En contraste, 'la oclusión del vaso principal (M1) puede traducirse en un infarto de todos los territorios irrigados por este vaso distales a la obstrucción'.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-46, pág. 83"
+  },
+  {
+    "id": 49,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "ACIA y ACIP – Origen y variantes",
+    "imagen_referencia": "Figura 2-47 — ACIA y ACIP con RM sagital y variantes de origen",
+    "pregunta": "La figura 2-47 de Haines muestra las arterias cerebelosas y sus variantes. Un paciente sufre infarto en el territorio de la ACIP izquierda (síndrome de Wallenberg). Según los datos de Haines, ¿de qué arteria se origina habitualmente la ACIP como rama única?",
+    "opciones": {
+      "a": "De la arteria basilar como rama única bilateral en el 50-60% de los casos",
+      "b": "De cada arteria vertebral como rama única en el 90% de los casos",
+      "c": "De la arteria cerebral posterior (ACP) en el 75% de los casos",
+      "d": "De la arteria cerebelosa superior como rama descendente en el 85% de los casos"
+    },
+    "respuesta_correcta": "b",
+    "justificacion": "Haines especifica en la figura 2-47 que 'La ACIP se origina habitualmente como una rama única de cada arteria vertebral (90% de los casos), pero está duplicada el 6% de las veces'. Adicionalmente, 'En el 75% de los casos, la arteria espinal posterior es una rama de la ACIP; en torno al 25% de las veces es una rama vertebral'. La oclusión de la ACIP o de la arteria vertebral que la origina produce el síndrome de Wallenberg.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-47, pág. 84"
+  },
+  {
+    "id": 50,
+    "tema": "Morfología externa del Sistema Nervioso Central",
+    "subtema": "Arterias vertebrales – Asimetría y variantes",
+    "imagen_referencia": "Figura 2-48 — Arterias vertebrales mostrando tamaños y variantes de simetría (A, B, C, D)",
+    "pregunta": "La figura 2-48 de Haines muestra las variantes de tamaño de las arterias vertebrales. En la práctica clínica de neuroimagen, el neurorradiólogo reporta 'hipoplasia de la arteria vertebral derecha'. Según los datos estadísticos de Haines, ¿con qué frecuencia se presenta hipoplasia de cualquiera de las dos arterias vertebrales?",
+    "opciones": {
+      "a": "En el 25-30% de los individuos",
+      "b": "En el 43% cuando es la izquierda y el 33% cuando es la derecha",
+      "c": "En el 4-6% de las personas",
+      "d": "En menos del 1% de la población"
+    },
+    "respuesta_correcta": "c",
+    "justificacion": "Haines detalla en la figura 2-48 que 'la arteria vertebral izquierda puede ser ligeramente mayor un 43% de las veces (C) y la arteria vertebral derecha en un 33% de los casos (D). En una minoría de personas, cualquiera de las dos arterias vertebrales puede ser hipoplásica (un 4-6%)'. Tener ambas vertebrales del mismo tamaño ocurre sólo en el 25-30% de los casos. La hipoplasia puede predisponer a isquemia del territorio vertebrobasilar.",
+    "referencia": "Haines DE. Neuroanatomía Clínica. 9ª Ed. Wolters Kluwer, 2015. Cap. 2, fig. 2-48, pág. 84"
+  }
+]
